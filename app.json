@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "KISAN AI",
+    "slug": "kisan-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F6F0D5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kisanai.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "KISAN AI uses the camera to detect crop diseases.",
+        "NSLocationWhenInUseUsageDescription": "KISAN AI uses location to show outbreak alerts and field mapping.",
+        "NSSpeechRecognitionUsageDescription": "KISAN AI uses speech recognition for voice commands.",
+        "NSMicrophoneUsageDescription": "KISAN AI uses the microphone for voice commands."
+      }
+    },
+    "android": {
+      "package": "com.kisanai.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "replace-with-eas-project-id"
+      }
+    }
+  }
+}
